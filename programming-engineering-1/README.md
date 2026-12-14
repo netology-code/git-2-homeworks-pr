@@ -6,6 +6,13 @@
 
 Данный репозиторий содержит выполненные практические задания по дисциплине.
 
+## Где хранятся решения (4 сценария)
+
+1. **Новый репозиторий GitHub:** https://github.com/NetologyTestH/programming-engineering-1
+2. **Репозиторий `test`:** https://github.com/NetologyTestH/test (папка `programming-engineering-1/`)
+3. **Репозиторий `git-2-homeworks-pr`:** https://github.com/NetologyTestH/git-2-homeworks-pr (папка `programming-engineering-1/`)
+4. **Локальный репозиторий на рабочем столе** (папка `Программная инженерия 1 - решения`) + архив.
+
 ---
 
 ## Список заданий и дедлайны
