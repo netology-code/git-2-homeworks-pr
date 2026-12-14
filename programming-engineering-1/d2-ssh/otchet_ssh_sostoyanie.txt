@@ -1,0 +1,19 @@
+﻿===== ДЗ 2 (SSH). ДЕДЛАЙН 28.10 =====
+
+### 1. Проверка наличия SSH-клиента ###
+C:\WINDOWS\System32\OpenSSH\ssh.exe
+OpenSSH_for_Windows_9.5p2, LibreSSL 3.8.2
+
+### 2. Наличие SSH-ключа ed25519 ###
+  agent
+  id_ed25519
+  id_ed25519.pub
+  known_hosts
+  known_hosts.old
+
+### 3. Публичный ключ ###
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDh1V/7cuYCtHvyPM0vHxiJAdqXi9qHkMjquQ8fiIRia 712@WIN-C4UM3B4G5HP
+
+### 4. Проверка подключения к GitHub ###
+Hi NetologyTestH! You've successfully authenticated, but GitHub does not provide shell access.
+

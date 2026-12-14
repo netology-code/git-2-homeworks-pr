@@ -1,0 +1,117 @@
+﻿===== ВЫВОД ВЫПОЛНЕНИЯ ВСЕХ СКРИПТОВ ДЗ 1 (BASH) =====
+
+############ task1_create_run.sh ############
+Создание Bash-скрипта и его запуск
+Текущая директория: /c/Users/712/OneDrive/Desktop/Программная инженерия 1 - решения/d1-bash
+Пользователь: 712
+Дата выполнения: Mon Dec 14 18:46:49 RTZ 2026
+
+############ task2_variables.sh ############
+Привет, World!
+Переменная number = 10
+Сумма: 10
+Разность: 4
+Произведение: 21
+Частное (целочисленное): 2
+Остаток: 1
+
+############ task3_if_exit.sh ############
+Файл task1_create_run.sh существует.
+ls -la вернул код: 0
+Оценка: хорошо
+
+############ task4_case_loops.sh ############
+Это яблоко
+=== Цикл while ===
+Итерация 1
+Итерация 2
+Итерация 3
+Итерация 4
+Итерация 5
+=== Цикл for ===
+Файл: file1
+Файл: file2
+Файл: file3
+
+############ task5_func_select.sh ############
+Скрипт вызван: task5_func_select.sh
+Первый аргумент: 
+Второй аргумент: 
+Всего аргументов: 0
+Привет, Александр!
+4 — чётное (код возврата 0)
+=== Выберите вариант ===
+1) Первый
+2) Второй
+3) Выход
+#? Вы выбрали второй
+
+############ task6_regexp_grep_sed_awk.sh ############
+=== Регулярные выражения (grep) ===
+Строки с годом 2000:
+Ivan Petrov, 2000-01-15, Moscow
+Строки, где фамилия начинается с 'P' или имени содержат 'a':
+Ivan Petrov, 2000-01-15, Moscow
+Anna Sidorova, 1995-03-22, Saint Petersburg
+Petr Ivanov, 1988-07-08, Kazan
+=== sed: замена ===
+Замена Ivan на Ivanov:
+Ivanov Petrov, 2000-01-15, Moscow
+Anna Sidorova, 1995-03-22, Saint Petersburg
+Petr Ivanovov, 1988-07-08, Kazan
+Olga Smirnova, 1992-12-01, Novosibirsk
+=== awk: печать полей ===
+Только имена и города:
+Ivan Petrov -> Moscow
+Anna Sidorova -> Saint Petersburg
+Petr Ivanov -> Kazan
+Olga Smirnova -> Novosibirsk
+
+############ task7_files.sh ############
+=== Просмотр файла (cat) ===
+banana
+apple
+cherry
+banana
+apple
+=== Сортировка (sort) ===
+apple
+apple
+banana
+banana
+cherry
+=== Сортировка с подсчётом уникальных (uniq -c после sort) ===
+      2 apple
+      2 banana
+      1 cherry
+=== Разбивка файла (split) ===
+(split создан chunk_ с суффиксами без расширения)
+  содержит: banana apple 
+  содержит: cherry banana 
+  содержит: apple 
+=== Поиск файлов (find) ===
+./task1_create_run.sh
+./task2_variables.sh
+./task3_if_exit.sh
+./task4_case_loops.sh
+./task5_func_select.sh
+./task6_regexp_grep_sed_awk.sh
+./task7_files.sh
+./task8_archives_passwords.sh
+
+############ task8_archives_passwords.sh ############
+=== Работа с архивами ===
+Создан архив:
+-rw-r--r-- 1 712 197121 183 Dec 14 18:46 sample_archive.tar.gz
+Содержимое архива:
+archive_sample.txt
+После извлечения: Содержимое файла для архива
+
+=== Генератор паролей ===
+Пароль 1: zpctHrM4phrP
+Пароль 2: aP4Ohuim$yj2Dj8!
+
+=== Работа с процессами / xargs ===
+Файлы с расширением .txt (вывод через xargs):
+-rw-r--r-- 1 712 197121 52 Dec 14 18:46 archive_sample.txt
+
