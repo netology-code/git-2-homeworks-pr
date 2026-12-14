@@ -1,0 +1,88 @@
+# Реальный вывод выполнения в Git Bash (подтверждение ДЗ 1 и ДЗ 3)
+
+Команды запущены пользователем в Git Bash 14.12.2026. Приведён фактический вывод терминала.
+
+## 1. Запуск bash-скрипта
+```
+/c/Users/712
+712
+Mon Dec 14 19:36:13 RTZ 2026
+```
+
+## 2. Переменные и арифметика
+```
+Привет, World!
+a=7 b=3  сумма=10 разность=4 произведение=21 частное=2 остаток=1
+```
+
+## 3. Условный оператор if
+```
+хорошо
+```
+
+## 4. case и циклы
+```
+Это яблоко
+for: one
+for: two
+for: three
+while: 1
+while: 2
+while: 3
+```
+
+## 5. Функции
+```
+Привет, Студент!
+```
+
+## 6. grep / sed / awk
+```
+grep по 2000:
+Ivan Petrov, 2000-01-15, Moscow
+sed замена Ivan->Ivanov:
+Ivanov Petrov, 2000-01-15, Moscow
+Anna Sidorova, 1995-03-22, Saint Petersburg
+Petr Ivanovov, 1988-07-08, Kazan
+awk имена и города:
+Ivan Petrov -> Moscow
+Anna Sidorova -> Saint Petersburg
+Petr Ivanov -> Kazan
+```
+
+## 7. Сортировка, разбивка, поиск
+```
+sort:
+apple
+apple
+banana
+cherry
+uniq -c:
+      2 apple
+      1 banana
+      1 cherry
+split:
+chunk_aa  chunk_ab
+find:
+(список файлов домашней директории)
+```
+
+## 8. Архивы и генератор паролей
+```
+архив создан:
+-rw-r--r-- 1 712 197121 134 Dec 14 19:36 /tmp/a.tar.gz
+пароль: JxlgLgSVvwa6
+```
+
+## 9. SSH: проверка ключа и подключения к GitHub
+```
+id_ed25519      id_ed25519.pub
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDh1V/7cuYCtHvyPM0vHxiJAdqXi9qHkMjquQ8fiIRia 712@WIN-C4UM3B4G5HP
+Hi NetologyTestH! You've successfully authenticated, but GitHub does not provide shell access.
+```
+
+## Вывод
+Все модули ДЗ 1 (Bash) выполнены успешно. SSH-доступ к GitHub (ДЗ 3) настроен и работает:
+- ключевая пара ed25519 присутствует в `~/.ssh/`;
+- публичный ключ корректен;
+- подключение `ssh -T git@github.com` проходит без пароля с приветствием GitHub.
